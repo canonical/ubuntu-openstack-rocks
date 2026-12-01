@@ -3,7 +3,7 @@ summary: Hashicorp Consul
 license: Apache-2.0
 description: |
   Ubuntu distribution of Hashicorp Consul
-version: "1.19.2"
+version: "2.1.0"
 base: bare
 # renovate: build-base: ubuntu:26.04@sha256:d31acef2a964b6df1f2b7e20a1525c4f2378024e087a4f8a8a9a4247e6a79573
 build-base: ubuntu@26.04
@@ -45,4 +45,4 @@ parts:
       - coreutils_bins
     plugin: nil
     stage-snaps:
-      - consul-client/1.19/edge
+      - consul-client/2.1/stable
