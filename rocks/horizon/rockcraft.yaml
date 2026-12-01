@@ -55,6 +55,7 @@ parts:
       - python3-watcher-dashboard
       - python3-masakari-dashboard
       - python3-cloudkitty-dashboard
+      - python3-redis
     override-stage: |
       craftctl default
       echo > $CRAFT_STAGE/etc/apache2/ports.conf
