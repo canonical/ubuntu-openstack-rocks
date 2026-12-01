@@ -17,7 +17,7 @@ it will help ensure that all layers of the image are imported
 into docker (this is just the top layer).
 
 ```bash
-> skopeo --insecure-policy copy oci-archive:consul_1.19.2_amd64.rock docker-daemon:consul:1.19.2
+> skopeo --insecure-policy copy oci-archive:consul_2.1.0_amd64.rock docker-daemon:consul:2.1.0
 ```
 
 If you are interested in giving it a go in Microk8s, you can
@@ -25,8 +25,8 @@ export the image from your docker registry and then into the
 microk8s registry:
 
 ```bash
-> docker save consul:1.19.2 > ./consul_1.19.2.tar
-> microk8s ctr image import ./consul_1.19.2.tar
+> docker save consul:2.1.0 > ./consul_2.1.0.tar
+> microk8s ctr image import ./consul_2.1.0.tar
 # Try with sunbeam
-> juju attach-resource consul consul-image=consul:1.19.2
+> juju attach-resource consul consul-image=consul:2.1.0
 ```
