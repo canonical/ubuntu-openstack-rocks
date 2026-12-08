@@ -46,6 +46,7 @@ parts:
       - designate-mdns
       - designate-producer
       - designate-worker
+      - python3-redis
     override-prime: |
       craftctl default
       echo > $CRAFT_PRIME/etc/apache2/ports.conf

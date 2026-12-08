@@ -40,3 +40,4 @@ parts:
       - sudo
       - ceilometer-agent-central
       - ceilometer-agent-notification
+      - python3-redis
