@@ -14,12 +14,21 @@ platforms:
   arm64:
 
 parts:
+  gophercloud:
+    plugin: go-use
+    source: https://git.launchpad.net/~sd-packages/+git/go-gophercloud
+    source-type: git
+    source-branch: 1.14-26.04
+    source-depth: 1
+
   openstack-exporter:
     plugin: go
     source: https://github.com/openstack-exporter/openstack-exporter
     source-commit: 3be9ddb59cedcbfad8f0c1c254cea10c9c1a06c6
     source-type: git
     source-depth: 1
+    after:
+      - gophercloud
     build-environment:
       - CGO_ENABLED: "0"
       - GOFLAGS: -mod=readonly -ldflags=-s
